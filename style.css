@@ -747,3 +747,13 @@ margin-top: 150px;
    border: 1px solid #efefef; 
    padding: 15px;
 }
+.active{
+    width: 12px;
+    height: 12px;
+    color: #24222240;
+}
+.more-icons{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
